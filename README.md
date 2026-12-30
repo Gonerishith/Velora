@@ -1,4 +1,4 @@
-# WaveChord
+# VELORA — Feel Every Frequency.
 
 WaveChord is a modern, modular, progressive web music listening application inspired by BitChord, Apple Music, and Spotify. It combines multi-provider real music discovery, an HTML5 + Web Audio API dual-deck playback engine, synchronized lyrics, IndexedDB offline & local audio storage, optional Firebase cloud synchronization, and server-side Gemini AI discovery.
 
